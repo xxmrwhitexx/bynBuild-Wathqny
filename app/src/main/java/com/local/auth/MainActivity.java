@@ -2,6 +2,7 @@ package com.local.auth;
 
 import android.app.*;
 import android.content.*;
+import android.content.ClipboardManager;
 import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.*;
