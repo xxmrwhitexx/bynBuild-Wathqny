@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.local.auth'
+    compileSdk 34
+    defaultConfig { applicationId 'com.local.auth'; minSdk 25; targetSdk 34; versionCode 1; versionName '1.0' }
+    buildTypes { release { signingConfig signingConfigs.debug; minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint { checkReleaseBuilds false }
+}
+dependencies { implementation 'com.journeyapps:zxing-android-embedded:4.3.0' }
